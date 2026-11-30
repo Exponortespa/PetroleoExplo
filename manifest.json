@@ -12,15 +12,15 @@
   "categories": ["productivity", "business"],
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%2314161B'/%3E%3Crect x='40' y='40' width='432' height='432' rx='80' fill='none' stroke='%23F58220' stroke-width='12'/%3E%3Ctext x='256' y='340' font-family='Arial' font-size='260' font-weight='bold' text-anchor='middle' fill='%23F58220'%3EE%3C/text%3E%3C/svg%3E",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%2314161B'/%3E%3Ctext x='96' y='128' font-family='Arial' font-size='100' font-weight='bold' text-anchor='middle' fill='%23F58220'%3EE%3C/text%3E%3C/svg%3E",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
